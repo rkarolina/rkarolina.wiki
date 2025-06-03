@@ -9,3 +9,10 @@ Location:
 
 > Plik → Opcje → Zapisywanie → Zapisywanie skoroszytów
 
+If AutoRecover is enabled you can view and restore previous versions.
+
+Open a file and then go to 
+> File → Info → Manage Workbook
+
+> Plik → Informacje → Zarządzaj skoroszytem
+
