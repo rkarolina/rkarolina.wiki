@@ -6,3 +6,4 @@
   - [Workbook inspection](https://github.com/rkarolina/rkarolina/wiki/Workbook-Inspection-%23Excel)
   - [Save workbooks](https://github.com/rkarolina/rkarolina/wiki/Save-workbooks-%23Excel)
   - [Macro recorder](https://github.com/rkarolina/rkarolina/wiki/Macro-recorder)
+  - [XLOOKUP](https://github.com/rkarolina/rkarolina/wiki/XLOOKUP-with-Multiple-Criteria)
