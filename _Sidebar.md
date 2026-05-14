@@ -7,3 +7,4 @@
   - [Save workbooks](https://github.com/rkarolina/rkarolina/wiki/Save-workbooks-%23Excel)
   - [Macro recorder](https://github.com/rkarolina/rkarolina/wiki/Macro-recorder)
   - [XLOOKUP](https://github.com/rkarolina/rkarolina/wiki/XLOOKUP-with-Multiple-Criteria)
+  - [Parameterising SQL queries to the database from Excel](https://skuteczneraporty.pl/jak-sterowac-z-excela-parametrami-zapytania-sql-do-bazy-danych-lekcja-26-w-kursie-pobieranie-danych-w-excelu-dla-finansistow/)
